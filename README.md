@@ -5,7 +5,6 @@ Soy un desarrollador de software enfocado en crear soluciones robustas, eficient
 ### 🚀 Sobre mí
 
 * 💻 Me especializo en el ecosistema **Java**, construyendo arquitecturas sólidas con Spring Framework y Hibernate/JPA.
-* 📱 Tengo experiencia desarrollando aplicaciones multiplataforma integrando **Flutter** y **Firebase**.
 * ⚙️ Aplico buenas prácticas de ingeniería, principios de Programación Orientada a Objetos (POO) y metodologías ágiles como **Scrum**.
 * 🎓 Actualmente trabajo bajo enfoques como el Modelo de Prototipado Evolutivo para garantizar entregas funcionales y adaptables.
 
