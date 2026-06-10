@@ -1,37 +1,56 @@
-# Hola, soy Gabo 👋
+# Hi, I'm Gabriel García Toríz 👋
 
-Soy un desarrollador de software enfocado en crear soluciones robustas, eficientes y escalables. Me apasiona el diseño de sistemas, el desarrollo de APIs REST y la creación de aplicaciones multiplataforma.
+Software Developer focused on backend and fullstack development.
 
-### 🚀 Sobre mí
+I mainly work with Java, Spring Boot, Oracle Database, Angular, REST APIs, and clean software architecture principles.
 
-* 💻 Me especializo en el ecosistema **Java**, construyendo arquitecturas sólidas con Spring Framework y Hibernate/JPA.
-* ⚙️ Aplico buenas prácticas de ingeniería, principios de Programación Orientada a Objetos (POO) y metodologías ágiles como **Scrum**.
-* 🎓 Actualmente trabajo bajo enfoques como el Modelo de Prototipado Evolutivo para garantizar entregas funcionales y adaptables.
+## 🚀 About me
 
-### 🛠️ Stack Tecnológico
+- Backend / Fullstack Developer
+- Experience with Java, Spring Boot, Oracle 19c, Angular and REST APIs
+- Interested in Clean Architecture, Hexagonal Architecture, DDD and SOLID principles
+- Currently building banking and enterprise-style applications
+- Open to backend, fullstack and Java development opportunities
 
-**Backend & Bases de Datos**
+## 🧰 Tech Stack
 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
+### Backend
+Java · Spring Boot · Spring Security · JPA/Hibernate · REST APIs · JWT
 
-**Frontend**
+### Database
+Oracle 19c · PL/SQL · Stored Procedures · Flyway · SQL
 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Thymeleaf](https://img.shields.io/badge/Thymeleaf-%23005C0F.svg?style=for-the-badge&logo=Thymeleaf&logoColor=white)
+### Frontend
+Angular · React · TypeScript · HTML · CSS
 
-**Herramientas & Entornos**
+### Tools
+Git · GitHub · Maven · Postman · Docker · SonarCloud
 
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+## 📌 Featured Projects
 
-### 📫 Conecta conmigo
+### Banking System API
+Backend project built with Java, Spring Boot and Oracle 19c.
 
-* [Email](gabtraxoficial@outlook.com)
+Features:
+- User registration and login
+- JWT authentication
+- Bank, card and ATM management
+- Withdrawals with denomination inventory
+- Stored procedures and Oracle integration
+- Clean Architecture / Hexagonal Architecture approach
 
----
-⭐️ *De desarrollador a desarrollador: siempre abierto a colaborar en proyectos interesantes.*
+### Banking Frontend
+Frontend application built with Angular.
+
+Features:
+- Login and registration
+- Dashboard
+- ATM information
+- Withdrawal history
+- API integration with Spring Boot backend
+
+## 📫 Contact
+
+- LinkedIn: [Your LinkedIn URL]
+- Email: [Your professional email]
+- Portfolio: [Your portfolio URL]
