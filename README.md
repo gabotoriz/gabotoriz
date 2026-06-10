@@ -1,4 +1,4 @@
-# Hi, I'm Gabriel García Toríz 👋
+# Hi, I'm Gabriel Toríz 👋
 
 Software Developer focused on backend and fullstack development.
 
