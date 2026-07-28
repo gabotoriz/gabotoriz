@@ -51,6 +51,4 @@ Features:
 
 ## 📫 Contact
 
-- LinkedIn: [Your LinkedIn URL]
-- Email: [Your professional email]
-- Portfolio: [Your portfolio URL]
+- Email: gabrielgarciatoriz@gmail.com
