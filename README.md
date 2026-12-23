@@ -2,12 +2,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a100e,50:413251,100:5c4077&height=220&section=header&text=GABRIEL%20TOR%C3%8DZ&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Backend%20%2F%20Fullstack%20Developer%20%C2%B7%20Sector%20bancario&descAlignY=58&descSize=18" width="100%" alt="Gabriel Toríz banner"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2600&pause=900&color=B9B8E2&center=true&vCenter=true&width=620&lines=Java+%2B+Spring+Boot+%2B+Oracle+19c;APIs+REST+con+arquitectura+limpia;Angular+%C2%B7+React+%C2%B7+TypeScript;Disponible+para+proyectos+freelance" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2600&pause=900&color=B9B8E2&center=true&vCenter=true&width=620&lines=Java+%2B+Spring+Boot+%2B+Oracle+19c;APIs+REST+con+arquitectura+limpia;Angular+%C2%B7+React+%C2%B7+TypeScript;Clean+Architecture+%C2%B7+Hexagonal+%C2%B7+DDD" alt="Typing SVG"/>
 
 ![Backend](https://img.shields.io/badge/Backend-Java%20%7C%20Spring%20Boot-413251?style=flat-square)
 ![Database](https://img.shields.io/badge/Database-Oracle%2019c-5c4077?style=flat-square)
 ![Frontend](https://img.shields.io/badge/Frontend-Angular%20%7C%20React-755e90?style=flat-square)
-![Freelance](https://img.shields.io/badge/Freelance-Disponible-5c4077?style=flat-square)
 
 [![GitHub](https://img.shields.io/badge/GitHub-gabotoriz-272832?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gabotoriz)
 [![Email](https://img.shields.io/badge/Email-Contacto-413251?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrielgarciatoriz@gmail.com)
@@ -21,7 +20,7 @@ Soy **Gabriel Toríz**, desarrollador **Backend / Fullstack** de México, enfoca
 
 Trabajo principalmente con **Java, Spring Boot, Oracle 19c, Angular y APIs REST**, aplicando principios de **Clean Architecture, Arquitectura Hexagonal, DDD y SOLID**.
 
-Actualmente trabajo en el sector bancario y estoy **disponible para proyectos freelance** backend, fullstack y Java.
+Actualmente trabajo en el sector bancario, en aplicaciones backend y fullstack con Java.
 
 ## 🛠️ Tech Stack
 
