@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2a0a4a,50:6d28d9,100:a855f7&height=220&section=header&text=GABRIEL%20TOR%C3%8DZ&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Backend%20%2F%20Fullstack%20Developer%20%C2%B7%20Sector%20bancario&descAlignY=58&descSize=18" width="100%" alt="Gabriel Toríz banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a100e,50:413251,100:5c4077&height=220&section=header&text=GABRIEL%20TOR%C3%8DZ&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Backend%20%2F%20Fullstack%20Developer%20%C2%B7%20Sector%20bancario&descAlignY=58&descSize=18" width="100%" alt="Gabriel Toríz banner"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2600&pause=900&color=A855F7&center=true&vCenter=true&width=620&lines=Java+%2B+Spring+Boot+%2B+Oracle+19c;APIs+REST+con+arquitectura+limpia;Angular+%C2%B7+React+%C2%B7+TypeScript;Disponible+para+proyectos+freelance" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2600&pause=900&color=B9B8E2&center=true&vCenter=true&width=620&lines=Java+%2B+Spring+Boot+%2B+Oracle+19c;APIs+REST+con+arquitectura+limpia;Angular+%C2%B7+React+%C2%B7+TypeScript;Disponible+para+proyectos+freelance" alt="Typing SVG"/>
 
-![Backend](https://img.shields.io/badge/Backend-Java%20%7C%20Spring%20Boot-6d28d9?style=flat-square)
-![Database](https://img.shields.io/badge/Database-Oracle%2019c-7c3aed?style=flat-square)
-![Frontend](https://img.shields.io/badge/Frontend-Angular%20%7C%20React-8b5cf6?style=flat-square)
-![Freelance](https://img.shields.io/badge/Freelance-Disponible-a855f7?style=flat-square)
+![Backend](https://img.shields.io/badge/Backend-Java%20%7C%20Spring%20Boot-413251?style=flat-square)
+![Database](https://img.shields.io/badge/Database-Oracle%2019c-5c4077?style=flat-square)
+![Frontend](https://img.shields.io/badge/Frontend-Angular%20%7C%20React-755e90?style=flat-square)
+![Freelance](https://img.shields.io/badge/Freelance-Disponible-5c4077?style=flat-square)
 
-[![GitHub](https://img.shields.io/badge/GitHub-gabotoriz-2a0a4a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gabotoriz)
-[![Email](https://img.shields.io/badge/Email-Contacto-6d28d9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrielgarciatoriz@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-%40gabtrax__tech-7c3aed?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gabtrax_tech/)
+[![GitHub](https://img.shields.io/badge/GitHub-gabotoriz-272832?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gabotoriz)
+[![Email](https://img.shields.io/badge/Email-Contacto-413251?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrielgarciatoriz@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-%40gabtrax__tech-5c4077?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gabtrax_tech/)
 
 </div>
 
@@ -67,7 +67,7 @@ API backend construida con Java 17 y Spring Boot, con colección de Bruno para p
 
 `Java 17` `Spring Boot` `REST API` `Bruno`
 
-[![View repository](https://img.shields.io/badge/View_repository-6d28d9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gabotoriz/supermercado)
+[![View repository](https://img.shields.io/badge/View_repository-5c4077?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gabotoriz/supermercado)
 
 </td>
 <td width="50%" valign="top">
@@ -80,7 +80,7 @@ Portafolio fotográfico full stack construido con Angular en el frontend y Sprin
 
 `Angular` `Spring Boot` `Full Stack`
 
-[![View repository](https://img.shields.io/badge/View_repository-6d28d9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gabotoriz/photo-portfolio)
+[![View repository](https://img.shields.io/badge/View_repository-5c4077?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gabotoriz/photo-portfolio)
 
 </td>
 </tr>
@@ -95,6 +95,6 @@ Portafolio fotográfico full stack construido con Angular en el frontend y Sprin
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,50:6d28d9,100:2a0a4a&height=110&section=footer" width="100%" alt="Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5c4077,50:413251,100:0a100e&height=110&section=footer" width="100%" alt="Footer"/>
 
 </div>
