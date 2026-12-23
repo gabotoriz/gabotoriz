@@ -1,54 +1,100 @@
-# Hi, I'm Gabriel Toríz 👋
+<div align="center">
 
-Software Developer focused on backend and fullstack development.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2a0a4a,50:6d28d9,100:a855f7&height=220&section=header&text=GABRIEL%20TOR%C3%8DZ&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Backend%20%2F%20Fullstack%20Developer%20%C2%B7%20Sector%20bancario&descAlignY=58&descSize=18" width="100%" alt="Gabriel Toríz banner"/>
 
-I mainly work with Java, Spring Boot, Oracle Database, Angular, REST APIs, and clean software architecture principles.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2600&pause=900&color=A855F7&center=true&vCenter=true&width=620&lines=Java+%2B+Spring+Boot+%2B+Oracle+19c;APIs+REST+con+arquitectura+limpia;Angular+%C2%B7+React+%C2%B7+TypeScript;Disponible+para+proyectos+freelance" alt="Typing SVG"/>
 
-## 🚀 About me
+![Backend](https://img.shields.io/badge/Backend-Java%20%7C%20Spring%20Boot-6d28d9?style=flat-square)
+![Database](https://img.shields.io/badge/Database-Oracle%2019c-7c3aed?style=flat-square)
+![Frontend](https://img.shields.io/badge/Frontend-Angular%20%7C%20React-8b5cf6?style=flat-square)
+![Freelance](https://img.shields.io/badge/Freelance-Disponible-a855f7?style=flat-square)
 
-- Backend / Fullstack Developer
-- Experience with Java, Spring Boot, Oracle 19c, Angular and REST APIs
-- Interested in Clean Architecture, Hexagonal Architecture, DDD and SOLID principles
-- Currently building banking and enterprise-style applications
-- Open to backend, fullstack and Java development opportunities
+[![GitHub](https://img.shields.io/badge/GitHub-gabotoriz-2a0a4a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gabotoriz)
+[![Email](https://img.shields.io/badge/Email-Contacto-6d28d9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrielgarciatoriz@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-%40gabtrax__tech-7c3aed?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gabtrax_tech/)
 
-## 🧰 Tech Stack
+</div>
+
+## ✦ About Me
+
+Soy **Gabriel Toríz**, desarrollador **Backend / Fullstack** de México, enfocado en aplicaciones bancarias y empresariales.
+
+Trabajo principalmente con **Java, Spring Boot, Oracle 19c, Angular y APIs REST**, aplicando principios de **Clean Architecture, Arquitectura Hexagonal, DDD y SOLID**.
+
+Actualmente trabajo en el sector bancario y estoy **disponible para proyectos freelance** backend, fullstack y Java.
+
+## 🛠️ Tech Stack
 
 ### Backend
-Java · Spring Boot · Spring Security · JPA/Hibernate · REST APIs · JWT
+
+<img src="https://skillicons.dev/icons?i=java,spring,hibernate&theme=dark" alt="Backend icons"/>
+
+`Java` · `Spring Boot` · `Spring Security` · `JPA/Hibernate` · `REST APIs` · `JWT`
 
 ### Database
-Oracle 19c · PL/SQL · Stored Procedures · Flyway · SQL
+
+<img src="https://skillicons.dev/icons?i=oracle,mysql&theme=dark" alt="Database icons"/>
+
+`Oracle 19c` · `PL/SQL` · `Stored Procedures` · `Flyway` · `SQL`
 
 ### Frontend
-Angular · React · TypeScript · HTML · CSS
+
+<img src="https://skillicons.dev/icons?i=angular,react,ts,html,css&theme=dark" alt="Frontend icons"/>
+
+`Angular` · `React` · `TypeScript` · `HTML` · `CSS`
 
 ### Tools
-Git · GitHub · Maven · Postman · Docker · SonarCloud
+
+<img src="https://skillicons.dev/icons?i=git,github,maven,postman,docker&theme=dark" alt="Tools icons"/>
+
+`Git` · `GitHub` · `Maven` · `Postman` · `Docker` · `SonarCloud`
+
+### Technical Foundations
+
+`Clean Architecture` · `Hexagonal Architecture` · `DDD` · `SOLID` · `REST APIs` · `JWT Authentication`
 
 ## 📌 Featured Projects
 
-### Banking System API
-Backend project built with Java, Spring Boot and Oracle 19c.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Features:
-- User registration and login
-- JWT authentication
-- Bank, card and ATM management
-- Withdrawals with denomination inventory
-- Stored procedures and Oracle integration
-- Clean Architecture / Hexagonal Architecture approach
+### 🛒 supermercado
 
-### Banking Frontend
-Frontend application built with Angular.
+**Java · Spring Boot · Maven**
 
-Features:
-- Login and registration
-- Dashboard
-- ATM information
-- Withdrawal history
-- API integration with Spring Boot backend
+API backend construida con Java 17 y Spring Boot, con colección de Bruno para probar los endpoints.
+
+`Java 17` `Spring Boot` `REST API` `Bruno`
+
+[![View repository](https://img.shields.io/badge/View_repository-6d28d9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gabotoriz/supermercado)
+
+</td>
+<td width="50%" valign="top">
+
+### 📷 photo-portfolio
+
+**Angular · Spring Boot · Full Stack**
+
+Portafolio fotográfico full stack construido con Angular en el frontend y Spring Boot en el backend.
+
+`Angular` `Spring Boot` `Full Stack`
+
+[![View repository](https://img.shields.io/badge/View_repository-6d28d9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gabotoriz/photo-portfolio)
+
+</td>
+</tr>
+</table>
 
 ## 📫 Contact
 
-- Email: gabrielgarciatoriz@gmail.com
+- **Email:** gabrielgarciatoriz@gmail.com
+- **GitHub:** [github.com/gabotoriz](https://github.com/gabotoriz)
+- **Instagram:** [@gabtrax_tech](https://www.instagram.com/gabtrax_tech/)
+- **Ubicación:** México
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,50:6d28d9,100:2a0a4a&height=110&section=footer" width="100%" alt="Footer"/>
+
+</div>
